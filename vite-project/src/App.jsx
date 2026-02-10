@@ -16,6 +16,16 @@ function App() {
       <TopicSelector setSelectedTopic={setSelectedTopic} />
 
       <Navigation setActiveTab={setActiveTab} />
+      <nav>
+        <button onClick={() => setActiveTab("pomodoro")}>
+          Pomodoro
+        </button>
+
+        <button onClick={() => setActiveTab("flashcards")}>
+          Flashcards
+        </button>
+      </nav>
+
 
       {activeTab === 'pomodoro' ? (
         <PomodoroModule topic={selectedTopic} />
