@@ -1,0 +1,26 @@
+{
+    "topicId": "react-useState",
+    "title": "React Hook - useState",
+    "estimatedMinutes": 20,
+    "learningContent": {
+      "markdown": "# React Hook - useState\n\nuseState pozwala przechowywać stan w komponencie funkcyjnym.\n\n## Podstawowa składnia\n\nconst [value, setValue] = useState(initialValue);\n\n## Najważniejsze\n- useState zwraca tablicę\n- setter powoduje re-render",
+      "keyPoints": [
+        "useState zwraca [wartość, setter]",
+        "Setter powoduje re-render",
+        "Nie modyfikuj state bezpośrednio"
+      ]
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Jak zadeklarować state licznika?",
+        "answer": "const [count, setCount] = useState(0);"
+      },
+      {
+        "id": "q2",
+        "question": "Co zwraca hook useState?",
+        "answer": "Tablicę: [wartość, funkcja setter]"
+      }
+    ]
+  }
+  

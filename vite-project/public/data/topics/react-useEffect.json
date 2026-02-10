@@ -1,0 +1,26 @@
+{
+    "topicId": "react-useEffect",
+    "title": "React Hook - useEffect",
+    "estimatedMinutes": 25,
+    "learningContent": {
+      "markdown": "# React Hook - useEffect\n\nuseEffect służy do obsługi efektów ubocznych.\n\n## Przykład\n\nuseEffect(() => {\n  console.log('Component mounted');\n}, []);\n\n## Najważniejsze\n- drugi argument to tablica zależności",
+      "keyPoints": [
+        "useEffect obsługuje efekty uboczne",
+        "Może działać przy mount, update i unmount",
+        "Tablica zależności steruje wywołaniem"
+      ]
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Do czego służy useEffect?",
+        "answer": "Do obsługi efektów ubocznych w komponencie"
+      },
+      {
+        "id": "q2",
+        "question": "Kiedy useEffect wykona się tylko raz?",
+        "answer": "Gdy tablica zależności jest pusta []"
+      }
+    ]
+  }
+  
